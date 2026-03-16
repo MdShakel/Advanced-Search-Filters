@@ -131,6 +131,10 @@ function filterItems() {
   // Update the UI Price Label immediately
   priceLabel.innerText = formatPrice(maxPrice);
 
+  // Update the slider background to visually represent the selected price
+  const fillPercentage = ((maxPrice - priceFilter.min) / (priceFilter.max - priceFilter.min)) * 100;
+    priceFilter.style.background = `linear-gradient(to right, var(--bright-green) ${fillPercentage}%, #e9ecef ${fillPercentage}%)`;
+
   // 2. Filter the master array
   const filteredData = properties.filter((prop) => {
     // Check Location
