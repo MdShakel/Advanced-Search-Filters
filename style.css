@@ -1,0 +1,93 @@
+/* =========================================
+   Variables & Resets
+   ========================================= */
+:root {
+  --dark-teal: #084c41;
+  --bright-green: #10a342;
+  --light-gray-bg: #f4f5f7;
+}
+
+body.bg-light-gray {
+  background-color: var(--light-gray-bg);
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.bg-teal {
+  background-color: var(--dark-teal) !important;
+}
+.text-teal {
+  color: var(--dark-teal) !important;
+}
+.text-green {
+  color: var(--bright-green) !important;
+}
+
+.sticky-sidebar {
+  top: 100px;
+  position: sticky;
+}
+
+/* =========================================
+   Custom Checkboxes (Green Theme)
+   ========================================= */
+.form-check-input:checked {
+  background-color: var(--bright-green);
+  border-color: var(--bright-green);
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(16, 163, 66, 0.25);
+  border-color: var(--bright-green);
+}
+
+/* =========================================
+   Custom Range Slider (Green Thumb)
+   ========================================= */
+.custom-range::-webkit-slider-thumb {
+  background: var(--bright-green);
+}
+.custom-range::-moz-range-thumb {
+  background: var(--bright-green);
+}
+.custom-range:focus::-webkit-slider-thumb {
+  box-shadow:
+    0 0 0 1px #fff,
+    0 0 0 0.25rem rgba(16, 163, 66, 0.25);
+}
+
+/* =========================================
+   Card Animations & Styling
+   ========================================= */
+.property-card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Smooth fade for elements entering the DOM */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade-in-item {
+  animation: fadeIn 0.3s ease forwards;
+}
